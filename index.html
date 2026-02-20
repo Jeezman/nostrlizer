@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nostrlizer — Nostr Article Reader</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Hashtag Prompt -->
+<div id="prompt-overlay">
+  <div id="prompt-box">
+    <h2>Nostrlizer</h2>
+    <p>Enter a hashtag to find long-form articles on Nostr</p>
+    <input type="text" id="hashtag-input" placeholder="e.g. bitcoin" autocomplete="off" spellcheck="false">
+    <button id="prompt-submit">Search Articles</button>
+  </div>
+</div>
+
+<!-- Header -->
+<header>
+  <h1>Nostrlizer <span id="header-tag"></span></h1>
+  <button id="search-again">New Search</button>
+</header>
+
+<!-- Status -->
+<div id="status" class="hidden"></div>
+
+<!-- Main App -->
+<div id="app">
+  <aside id="sidebar">
+    <h3>Filter by Hashtag</h3>
+    <div class="filter-toggle">
+      <button id="btn-or" class="active">OR</button>
+      <button id="btn-and">AND</button>
+    </div>
+    <div id="tag-list"></div>
+    <div id="showing-count"></div>
+  </aside>
+  <main id="cards"></main>
+</div>
+
+<!-- Article Modal -->
+<div id="article-overlay">
+  <div id="article-modal">
+    <button id="modal-close">&times;</button>
+    <div id="modal-header">
+      <h2 id="modal-title"></h2>
+      <div id="modal-author-row">
+        <img id="modal-avatar" src="" alt="">
+        <span id="modal-author-name"></span>
+      </div>
+      <div id="modal-time"></div>
+      <div id="modal-tags"></div>
+    </div>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
